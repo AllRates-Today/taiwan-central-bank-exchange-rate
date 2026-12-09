@@ -32,11 +32,11 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-08 by Central Bank of the Republic of China (Taiwan) — 1 rate. Updated 2026-12-08.</summary>
+<summary>Table as text: published 2026-12-09 by Central Bank of the Republic of China (Taiwan) — 1 rate. Updated 2026-12-09.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| USD | TWD | close | 32.979 |
+| USD | TWD | close | 33.016 |
 
 </details>
 
